@@ -8,9 +8,9 @@ Shenzhen Qidian Electronic Technology Co., Ltd. is the operating company behind 
 
 - [Silicone Lick Mats](https://www.topslowfeeder.com/products/silicone-lick-mats/): 10 products.
 - [Silicone Slow Feeders](https://www.topslowfeeder.com/products/silicone-slow-feeders/): 10 products.
-- [Silicone Snuffle Mats](https://www.topslowfeeder.com/products/silicone-snuffle-mats/): 2 products.
+- [Silicone Snuffle Mats](https://www.topslowfeeder.com/products/silicone-snuffle-mats/): 3 products.
 
-## Core Products (22)
+## Core Products (23)
 
 ### Silicone Lick Mats & Slow Feeder Mats
 
@@ -42,6 +42,7 @@ Shenzhen Qidian Electronic Technology Co., Ltd. is the operating company behind 
 
 - [Silicone Snuffle Mat for Dogs](https://www.topslowfeeder.com/products/silicone-snuffle-mat/): 205 x 205 x 17 mm · 213 g · 7 colours · SKU SSM-001.
 - [Leaf-Pad Silicone Snuffle Mat](https://www.topslowfeeder.com/products/leaf-pad-silicone-snuffle-mat/): 205 x 205 x 17 mm · 195.8 g · 6 colours · SKU SSM-002.
+- [Large Silicone Snuffle Mat (414 mm)](https://www.topslowfeeder.com/products/large-silicone-snuffle-mat/): 414 mm · 770.7 g · 7 colours · SKU SSM-003.
 
 ## Blog (8 posts, newest first)
 
@@ -93,7 +94,7 @@ Our own plant in Guangdong has been running since 2013: 5,000 m², 90+ staff, 10
 ## Site Structure
 
 - Home: https://www.topslowfeeder.com/
-- Products index: https://www.topslowfeeder.com/products/ (22 product detail pages, split into 3 categories: Silicone Lick Mats and Silicone Slow Feeders)
+- Products index: https://www.topslowfeeder.com/products/ (23 product detail pages, split into 3 categories: Silicone Lick Mats and Silicone Slow Feeders)
 - OEM/ODM: https://www.topslowfeeder.com/oem-odm
 - Solutions: /for-amazon-sellers, /for-pet-brands, /for-wholesalers
 - About: https://www.topslowfeeder.com/about
