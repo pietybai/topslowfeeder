@@ -1,1 +1,7 @@
 /products/paw-shaped-mat-mold-set/ /products/slow-feeder-insert/ 301
+
+# Google 抓到过一批 /blog/products/<slug>/ 的错误 URL（404），301 到对应产品页
+/blog/products/dog-licking-ball-slow-feeder-bowl/ /products/dog-licking-ball-slow-feeder-bowl/ 301
+/blog/products/dog-licking-ball-slow-feeder-bowl /products/dog-licking-ball-slow-feeder-bowl/ 301
+/blog/products/spiral-slow-feeder-bowl-ice-mold/ /products/spiral-slow-feeder-bowl-ice-mold/ 301
+/blog/products/spiral-slow-feeder-bowl-ice-mold /products/spiral-slow-feeder-bowl-ice-mold/ 301
