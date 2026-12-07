@@ -61,6 +61,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.topslowfeeder.com/quality-and-testing</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.topslowfeeder.com/shipping-and-lead-times</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.topslowfeeder.com/for-wholesalers</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
