@@ -73,10 +73,22 @@ if (contactForm) {
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending…';
 
+    // Subject carries the SKU/product so the inbox line reads like a real inquiry,
+    // not the default "New Form Submission from your Website".
+    const fd = new FormData(contactForm);
+    const skuVal = (fd.get('sku') || '').toString().trim();
+    const prodVal = (fd.get('product') || '').toString().trim();
+    const subjField = contactForm.querySelector('input[name="subject"]');
+    if (subjField) {
+      const tag = [skuVal, prodVal].filter(Boolean).join(' · ');
+      subjField.value = tag ? 'Inquiry — ' + tag : 'New Inquiry from Top Slow Feeder Website';
+      fd.set('subject', subjField.value);
+    }
+
     try {
       const res = await fetch(contactForm.action, {
         method: 'POST',
-        body: new FormData(contactForm)
+        body: fd
       });
       const data = await res.json();
       if (data.success) {
