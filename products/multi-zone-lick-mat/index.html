@@ -46,6 +46,21 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "One Beagle, Three Feeding Zones | LM-018 Silicone Slow Feeder Lick Mat",
+  "description": "Watch a beagle try LM-018's three feeding zones: kibble from the raised maze ridges, then a spread from the flat lick surface. A 10-second product demo.",
+  "thumbnailUrl": [
+    "https://www.topslowfeeder.com/assets/images/products/multi-zone-lick-mat-video-poster.webp"
+  ],
+  "uploadDate": "2026-12-17T16:00:26+00:00",
+  "duration": "PT10S",
+  "contentUrl": "https://www.youtube.com/watch?v=w7HQVdqwxDo",
+  "embedUrl": "https://www.youtube.com/embed/w7HQVdqwxDo"
+}
+  </script>
   <meta property="og:image" content="https://www.topslowfeeder.com/assets/images/products/silicone-slow-feeder-lick-mat-wholesale-main.webp" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -194,6 +209,55 @@
           <li>Custom packaging — poly bag (standard) or printed color box (minimum 200 pcs)</li>
           <li>Amazon FBA preparation — FNSKU labeling, FBA-compliant packaging, direct shipment to fulfillment centers</li>
         </ul>
+
+        <div class="pvid" id="product-video">
+          <style>
+            .pvid { display: flex; gap: 32px; align-items: flex-start; margin: 8px 0 36px; }
+            .pvid-frame { position: relative; flex: 0 0 280px; width: 280px; aspect-ratio: 9 / 16; border-radius: var(--radius); overflow: hidden; background: #000; border: 1px solid var(--border); cursor: pointer; }
+            .pvid-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+            .pvid-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+            .pvid-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: rgba(0,0,0,.22); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+            .pvid-play span { width: 62px; height: 62px; border-radius: 50%; background: rgba(255,255,255,.94); display: flex; align-items: center; justify-content: center; font-size: 22px; color: #111; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+            .pvid-copy { flex: 1 1 auto; min-width: 0; }
+            .pvid-copy h3 { font-size: 1.05rem; color: var(--navy); margin: 0 0 8px; }
+            @media (max-width: 640px) {
+              .pvid { flex-direction: column; align-items: center; gap: 20px; }
+              .pvid-frame { flex: none; width: 100%; max-width: 300px; }
+              .pvid-copy { width: 100%; }
+            }
+          </style>
+          <div class="pvid-frame" data-vid="w7HQVdqwxDo" data-title="One Beagle, Three Feeding Zones | LM-018 Silicone Slow Feeder Lick Mat">
+            <img loading="lazy" decoding="async" src="../../assets/images/products/multi-zone-lick-mat-video-poster.webp" alt="One Beagle, Three Feeding Zones | LM-018 Silicone Slow Feeder Lick Mat" width="720" height="1280" />
+            <button type="button" class="pvid-play" aria-label="Play the video: One Beagle, Three Feeding Zones | LM-018 Silicone Slow Feeder Lick Mat"><span>&#9654;</span></button>
+          </div>
+          <div class="pvid-copy">
+            <h3>One Beagle, Three Feeding Zones | LM-018 Silicone Slow Feeder Lick Mat</h3>
+            <p style="color:var(--text-muted);margin:0;">10 seconds with a beagle and the multi-zone lick mat: kibble from the raised maze ridges first, then a spread from the flat lick surface.</p>
+            <ul style="margin:12px 0 0;padding-left:20px;color:var(--text-muted);">
+              <li style="margin-bottom:8px;">Raised maze ridges give dry kibble somewhere to work through</li>
+              <li style="margin-bottom:8px;">Flat lick surface for wet food and spreads</li>
+              <li style="margin-bottom:8px;">Raised cups hold a little water, kibble or treats</li>
+            </ul>
+          </div>
+        </div>
+        <script>
+          (function () {
+            var frames = document.querySelectorAll('.pvid-frame[data-vid]');
+            Array.prototype.forEach.call(frames, function (f) {
+              f.addEventListener('click', function () {
+                var id = f.getAttribute('data-vid');
+                var ifr = document.createElement('iframe');
+                ifr.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
+                ifr.title = f.getAttribute('data-title') || 'Product video';
+                ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                ifr.allowFullscreen = true;
+                f.innerHTML = '';
+                f.style.cursor = 'default';
+                f.appendChild(ifr);
+              }, { once: true });
+            });
+          })();
+        </script>
 
         <h3 style="font-size:1.05rem;color:var(--navy);margin-bottom:12px;">FAQ</h3>
         <div style="display:flex;flex-direction:column;gap:12px;">
