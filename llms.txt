@@ -108,8 +108,8 @@ Our own plant in Dongguan, Guangdong has been running since 2013: 5,000+ m², 10
 - [Amazon FBA Supply](https://www.topslowfeeder.com/for-amazon-sellers): FBA-ready fulfillment. FNSKU barcode application, poly-bagging / retail box packaging, carton labeling, direct shipment to Amazon FCs in US, UK, EU. MOQ from 10 pcs.
 - [Private Label for Pet Brands](https://www.topslowfeeder.com/for-pet-brands): Private label and exclusive product development for pet brand owners. From private label to fully custom product design.
 - [Wholesale Supply](https://www.topslowfeeder.com/for-wholesalers): Wholesale silicone pet products for distributors. Stable supply chain, competitive pricing, MOQ from 10 pcs, fast restocking.
-- [Wholesale Dog Toys](https://www.topslowfeeder.com/wholesale-dog-toys): Bulk silicone dog toys — three treat dispensers in production, stock colours from 10 pcs, mixed orders, FNSKU-ready packaging, cartons and lead times on the page.
-- [Dog Toy Manufacturer](https://www.topslowfeeder.com/dog-toy-manufacturer): Who actually makes the toys — plant capacity, the two silicone processes, the three shapes in production, and how a new shape is quoted.
+- [Wholesale Dog Toys](https://www.topslowfeeder.com/wholesale-dog-toys): Bulk silicone dog toys — three dog treat dispensers in production, stock colours from 10 pcs, mixed orders, FNSKU-ready packaging, cartons and lead times on the page.
+- [Dog Toy Manufacturer](https://www.topslowfeeder.com/dog-toy-manufacturer): Who actually makes the toys — plant capacity, the two silicone processes, the three dog toy shapes in production, and how a new dog toy shape is quoted.
 - [Pet Feeder Manufacturer](https://www.topslowfeeder.com/pet-feeder-manufacturer): Silicone pet feeder manufacturing in Dongguan — 31 stock products across slow feeder bowls, lick mats, snuffle mats and enrichment toys, with the plant facts, material reports and order terms.
 - [Quality & Testing](https://www.topslowfeeder.com/quality-and-testing): What is checked in-house (material, press, packing), the nine lab reports held on the silicone material, and what a material test does not cover.
 - [Shipping & Lead Times](https://www.topslowfeeder.com/shipping-and-lead-times): Reply within 12 hours, sample ~7 days, production 15–25 days, then sea, air or express; what goes in the carton and what can move a ship date.
@@ -147,7 +147,7 @@ Our own plant in Dongguan, Guangdong has been running since 2013: 5,000+ m², 10
 ## Site Structure
 
 - Home: https://www.topslowfeeder.com/
-- Products index: https://www.topslowfeeder.com/products/ (31 product detail pages, split into 4 categories: Silicone Lick Mats and Silicone Slow Feeders)
+- Products index: https://www.topslowfeeder.com/products/ (31 product detail pages, split into 4 categories: Silicone Lick Mats, Silicone Slow Feeders, Silicone Snuffle Mats, Silicone Enrichment Toys)
 - OEM/ODM: https://www.topslowfeeder.com/oem-odm
 - Solutions: /for-amazon-sellers, /for-pet-brands, /for-wholesalers
 - Wholesale dog toys: https://www.topslowfeeder.com/wholesale-dog-toys
